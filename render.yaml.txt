@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: idmate-backend
+    env: linux
+    plan: free
+    buildCommand: ""  # no build needed
+    startCommand: ./start.sh
